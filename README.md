@@ -22,6 +22,11 @@
 
 ---
 
+> [!NOTE]
+> **SuperCCM Desktop 0.1.0 Preview is now available!**
+>
+> Visit our official website to download the Windows installer or try the interactive online demo: **[aiccm.cn](https://aiccm.cn/)** ([aiccm.net](https://aiccm.net/)).
+
 ## ❇️ Installation
 
 ```bash
