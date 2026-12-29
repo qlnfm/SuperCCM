@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/logo.png" alt="SuperCCM Logo" width="200"/>
+<img src="docs/assets/web/SuperCCM.png" alt="SuperCCM Logo" width="200"/>
 
 ---
 
